@@ -541,7 +541,7 @@ var playoffResultados = [
    Ejemplo tras el sorteo:  ["1º", "G2", "", ""]  y  ["G1", "G3", "", ""]
    --------------------------------------------------------------------- */
 var semifinales = [
-  ["1RO FASE REGULAR", "", "", ""],   // SF1
+  ["UPP", "", "", ""],   // SF1
   ["", "", "", ""]    // SF2
 ];
 
@@ -569,6 +569,9 @@ var granFinal = ["", ""];
    Ejemplo:  ["PO1", "SÁB 6:45 PM"],
    --------------------------------------------------------------------- */
 var programacionEliminatoria = [
+  ["PO1", "VIE 7:00 PM"],
+  ["PO2", "VIE 8:00 PM"],
+  ["PO3", "VIE 9:00 PM"]
 ];
 
 /* ---------------------------------------------------------------------
@@ -581,9 +584,9 @@ var programacionEliminatoria = [
    corrija algún resultado de la tabla.
    --------------------------------------------------------------------- */
 var playoffOficiales = {
-  confirmado: false,
-  primero: "",
-  cruces: []
+  confirmado: true,
+  primero: "UPI",
+  cruces: [["INT", "ULT"], ["TON", "LUNV"], ["CER", "MTD"]]
 };
 
 /* ---------------------------------------------------------------------
